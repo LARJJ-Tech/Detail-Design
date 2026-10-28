@@ -126,6 +126,10 @@ for s = 1:nStages
         ctAbs = sqrt(max(vm.^2 - ca.^2, 0));
         ct = swirlSign .* ctAbs;
 
+        if isTurbine
+            ct(1) = -ctAbs(1);
+        end
+
         % Choose swirl sign using supplied relative-speed magnitudes.
         for j = rotorStations
             if abs(u(j)) > 1e-10 && wm(j) > 0
