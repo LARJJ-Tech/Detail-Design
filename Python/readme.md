@@ -23,7 +23,6 @@ example for a constant thickness disc with simple temperature distribution. `run
 is a simple validation case to test the code is working well. `Post.xlsx` has sample output
 and plots.
 
-
 ## Requirements and setup
 
 The code requires Python, NumPy, and SciPy:
@@ -188,4 +187,3 @@ The model does not currently include plasticity, creep, residual stress,
 fatigue, local geometric stress concentrations, or a full three-dimensional
 stress state. The elastic von Mises stress should not by itself be treated as
 a complete prediction of disc burst or service life.
-
