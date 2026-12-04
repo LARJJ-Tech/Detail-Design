@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use discstress, please cite the specific version used."
+title: "discstress: Turbomachinery disc stress calculator."
+type: software
+authors:
+  - family-names: "Ferrer-Vidal España-Heredia"
+    given-names: "Luis"
+    email: "luis.ferrer-vidal@erau.edu"
+version: "2026.11"
+date-released: 2026-11-06
+license: BSD-2-Clause
+repository-code: "https://github.com/ferrervidal/discstress"
+abstract: >-
+  A simple turbomachinery disc stress calculator using the ring-discretization method.
+keywords:
+  - turbomachinery
+  - mechanical-engineering
+
