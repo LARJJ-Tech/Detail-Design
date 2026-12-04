@@ -19,9 +19,10 @@ discstress/
 
 `discstress.py` contains the `Disc` and `Ring` classes. `run_discStress.py`
 is an example calculation script. `run_calcConstDisc.py` is an another, less-detailed
-example for a constant thickness disc with simple temperature distribution. `run_validate.py` 
+example for a constant thickness disc with simple temperature distribution. `run_validate.py`
 is a simple validation case to test the code is working well. `Post.xlsx` has sample output
 and plots.
+
 
 ## Requirements and setup
 
@@ -187,4 +188,4 @@ The model does not currently include plasticity, creep, residual stress,
 fatigue, local geometric stress concentrations, or a full three-dimensional
 stress state. The elastic von Mises stress should not by itself be treated as
 a complete prediction of disc burst or service life.
-```
+
